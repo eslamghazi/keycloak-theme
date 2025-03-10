@@ -15,21 +15,21 @@ yarn install # Or use an other package manager, just be sure to delete the yarn.
 ```
 # push
 
-- at github:
+* at github:
 - git remote add origin https://github.com/eslamghazi/El-wafaaTech_keycloak_theme
 - git checkout main
 - git push origin main
 
-- at azure:
+* at azure:
 - git remote add azure https://agmghazi@dev.azure.com/agmghazi/Clinic/_git/Clinic
 - git checkout keycloak-theme
 - git push azure keycloak-theme
 
-- create empty branch:
+* create empty branch:
 - git checkout --orphan keycloak-theme
 - git commit --allow-empty -m "Initial empty commit for Azure"
 
-- For remove git:
+* For remove git:
 - git remote remove azure
 
 # Testing the theme locally
