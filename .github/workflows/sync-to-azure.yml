@@ -1,0 +1,24 @@
+name: Sync GitHub to Azure DevOps
+
+on:
+  push:
+    branches:
+      - main  # Change to your branch if needed
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Configure Git
+        run: |
+          git config --global user.email "eslamghazi20002@gmail.com"
+          git config --global user.name "eslamghazi"
+
+      - name: Authenticate & Push to Azure DevOps
+        run: |
+          git remote add azure https://$(echo ${{ secrets.AZURE_PAT }})@dev.azure.com/agmghazi/Clinic/_git/Clinic
+          git push --force azure keycloak-theme
