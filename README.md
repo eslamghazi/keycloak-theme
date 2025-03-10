@@ -16,9 +16,9 @@ yarn install # Or use an other package manager, just be sure to delete the yarn.
 # push
 
 ```bash
-* git add .
-* git commit -m "Initial commit on keycloak-theme"
-* git pushboth
+git add .
+git commit -m "Initial commit on keycloak-theme"
+git pushboth
 ```
 
 # Testing the theme locally
