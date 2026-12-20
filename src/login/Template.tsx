@@ -17,7 +17,6 @@ import { redirectUrlOrigin } from "./shared/redirectUrlOrigin";
 
 import { useTheme } from "@/components/theme-provider";
 
-import companylogo from "./assets/img/companylogo.svg";
 
 import {
     DropdownMenu,
@@ -127,7 +126,6 @@ export default function Template(props: TemplateProps<KcContext, I18n>) {
                         <Card>
                             <CardHeader className="text-center px-6 pt-6">
                                 <div className="flex items-center mx-auto mb-2  justify-between gap-2 lg:hidden">
-                                    <img src={companylogo} className="h-12 w-36" alt="" />
                                 </div>
                                 <CardTitle>
                                     {(() => {
